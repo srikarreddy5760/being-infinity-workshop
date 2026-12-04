@@ -44,7 +44,7 @@ function randomUser(){
     })
 }
 function MyrandomUser(){
-    fetch("http://localhost:3000/api/users/randomuser")
+    fetch("/api/users/randomuser")
     .then(function(res){
         return res.json();
     })
