@@ -1,11 +1,11 @@
 var users=[
     {
-        "name":"Firoz",
+        "name":"Srikar",
         "gender":"Male",
         "image":"john.png"
     },
     {
-        "name":"Jane",
+        "name":"Manaswini",
         "gender":"Female",
         "image":"jane.png"
     }
