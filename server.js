@@ -1,9 +1,11 @@
-const express = require("express");
-const app = express();
-const port = process.env.PORT || 3000;
+const express = require("express"); //import express module 
 
-app.use(express.static("frontend"));
+const app = express(); // create a instance of express application
+
+const port =process.env.PORT || 3000; // Use the PORT environment variable if available, otherwise default to 3000
+
+app.use(express.static("frontend")); 
 
 app.listen(port, function(){
-    console.log("Server is running on : http://localhost:" + port);
-})
+    console.log("The Server is running on port : http://localhost:" + port);
+}) // write the server to listen on the specified port and log a message when it starts
