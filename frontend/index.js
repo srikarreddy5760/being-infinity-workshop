@@ -7,7 +7,7 @@ var users=[
     {
         "name":"Manaswini",
         "gender":"Female",
-        "image":"jane.png"
+        "image":"jane.jpeg"
     }
 ]
 
