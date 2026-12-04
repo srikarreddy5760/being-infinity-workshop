@@ -1,8 +1,8 @@
 var users=[
     {
-        "name":"Srikar",
+        "name":"rami",
         "gender":"Male",
-        "image":"john.png"
+        "image":"jone.jpeg"
     },
     {
         "name":"Manaswini",
